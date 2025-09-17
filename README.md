@@ -19,7 +19,8 @@ A Blazor WebAssembly app for managing and registering for events.
 - **Layout/** → Shared layout components (`MainLayout`, `NavMenu`)  
 - **Models/** → C# models (`Event.cs`, `RegistrationModel.cs`)  
 - **Services/** → App state management (`AppState.cs`)  
-- **wwwroot/** → Static files  
+- **wwwroot/** → Static files  (CSS,JS,Images)![App Screenshot](wwwroot/screenshot.png)
+
 
 ## ▶️ How to Run
 1. Clone this repository  
